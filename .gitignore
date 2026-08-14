@@ -1,0 +1,33 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos y pesos
+*.pt
+*.pth
+*.torchscript
+*.onnx
+*.engine
+datasets/
+runs/
+runs/
+
+# Salidas y resultados
+output/
+figures/
+*.mp4
+*.gif
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
